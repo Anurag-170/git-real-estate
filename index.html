@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomeQuest – Real Estate</title>
+    <style>
+        :root {
+            --primary: #16a34a;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: var(--light);
+            color: #333;
+        }
+
+        header {
+            background: white;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            color: var(--primary);
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)),
+                url('https://images.unsplash.com/photo-1560518883-ce09059eeffa');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 60px;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #15803d;
+        }
+
+        section {
+            padding: 60px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        .stat h3 {
+            font-size: 36px;
+            color: var(--primary);
+        }
+
+        .properties {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .property {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        .property img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .property div {
+            padding: 20px;
+        }
+
+        .property p {
+            color: var(--gray);
+            margin: 10px 0;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 900px) {
+            header {
+                flex-direction: column;
+            }
+
+            .hero h2 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HomeQuest</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#properties">Properties</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Dream Home</h2>
+        <p>Trusted real estate solutions for buying, selling, and renting properties</p>
+        <button class="btn" onclick="scrollToProperties()">View Properties</button>
+    </section>
+
+    <section class="stats">
+        <div class="stat">
+            <h3>2K+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat">
+            <h3>850+</h3>
+            <p>Properties Sold</p>
+        </div>
+        <div class="stat">
+            <h3>15+</h3>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat">
+            <h3>30+</h3>
+            <p>Cities Covered</p>
+        </div>
+    </section>
+
+    <section id="properties">
+        <h2 style="text-align:center; margin-bottom:40px">Featured Properties</h2>
+        <div class="properties">
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" />
+                <div>
+                    <h3>Luxury Villa</h3>
+                    <p>California • $850,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" />
+                <div>
+                    <h3>Modern Apartment</h3>
+                    <p>New York • $420,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+            <div class="property">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" />
+                <div>
+                    <h3>Family House</h3>
+                    <p>Texas • $310,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 HomeQuest Real Estate. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function scrollToProperties() {
+            document.getElementById('properties').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+
+</html>
